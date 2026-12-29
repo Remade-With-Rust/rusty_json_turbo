@@ -12,6 +12,15 @@ Allocator update; no API change (`cargo semver-checks` against crates.io: no sem
 
 ## [Unreleased]
 
+## [0.3.4](https://github.com/Remade-With-Rust/rusty_json_turbo/compare/rusty_json_turbo-v0.3.3...rusty_json_turbo-v0.3.4) - 2026-12-29
+
+### Other
+
+- 444 active installs
+- 441 active installs
+- 363 active installs
+- 360 active installs
+
 ## [0.3.3](https://github.com/Remade-With-Rust/rusty_json_turbo/compare/rusty_json_turbo-v0.3.2...rusty_json_turbo-v0.3.3) - 2026-11-23
 
 ### Other
